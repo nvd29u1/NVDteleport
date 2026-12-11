@@ -1,0 +1,2 @@
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "Dùng trong lúc bơm vị trí để giữ iReloc hoạt động nền và tránh hệ thống treo làm mất vị trí mô phỏng.";
+"NSLocationWhenInUseUsageDescription" = "Dùng trong lúc bơm vị trí để giữ iReloc chạy nền và kích hoạt đăng ký Dịch vụ định vị của hệ thống.";

@@ -1,0 +1,526 @@
+/* Tabs & Common */
+"tab.location" = "Định vị";
+"tab.settings" = "Cài đặt";
+"tab.logs" = "Chẩn đoán";
+"common.alert.title" = "Thông báo";
+"common.ok" = "OK";
+"common.cancel" = "Huỷ";
+"common.close" = "Đóng";
+"common.save" = "Lưu";
+"common.apply" = "Áp dụng";
+"common.delete" = "Xoá";
+"common.rename" = "Đổi tên";
+"common.clear" = "Xoá";
+"common.retry" = "Thử lại";
+"common.stop" = "Dừng";
+"common.restore" = "Tiếp tục";
+"common.enable" = "Mở Cài đặt";
+
+/* Appearance, Map Sources & Styles */
+"appearance.system" = "Theo hệ thống";
+"appearance.light" = "Sáng";
+"appearance.dark" = "Tối";
+
+"map.source.apple" = "Apple Maps (mặc định hệ thống)";
+"map.source.esri_street" = "Đường phố toàn cầu (Esri · WGS-84)";
+"map.source.osm" = "OpenStreetMap (mở · WGS-84)";
+"map.source.esri_satellite" = "Vệ tinh toàn cầu (Esri · WGS-84)";
+
+"map.source.apple.short" = "Apple Maps";
+"map.source.esri_street.short" = "Đường phố toàn cầu";
+"map.source.osm.short" = "OSM";
+"map.source.esri_satellite.short" = "Vệ tinh";
+
+"map.style.standard" = "Tiêu chuẩn";
+"map.style.satellite" = "Vệ tinh";
+"map.style.hybrid" = "Kết hợp";
+
+/* Settings */
+"settings.title" = "Cài đặt";
+"settings.section.location" = "Tuỳ chọn vị trí";
+"settings.nmea_interval" = "Khoảng NMEA · %.1f giây";
+"settings.duration" = "Thời lượng phiên";
+"settings.duration.continuous" = "Liên tục";
+"settings.duration.seconds" = "%d giây";
+"settings.duration.hours" = "%d giờ";
+"settings.gcj02" = "Lệch GCJ-02 Trung Quốc đại lục";
+"settings.micro_jitter" = "Rung vi mô (±0,6m trôi GPS)";
+"settings.dynamic_island.title" = "Chỉ báo Dynamic Island";
+"settings.dynamic_island.on_hint" = "Hiện viên thuốc vị trí màu xanh ở Dynamic Island / thanh trạng thái";
+"settings.dynamic_island.off_ready" = "Đã ẩn (vị trí nền im lặng đang hoạt động)";
+"settings.dynamic_island.off_need_always" = "Cần đặt quyền Vị trí thành \"Luôn luôn\" mới ẩn được";
+"settings.background_mode.title" = "Chế độ nền";
+"settings.background_mode.always" = "Giữ nền bằng vị trí gốc đã sẵn sàng";
+"settings.background_mode.upgrade_hint" = "Đặt quyền Vị trí thành \"Luôn luôn\" để ổn định nhất khi chạy lâu";
+"settings.background_mode.action" = "Cài đặt";
+"settings.background_mode.footer" = "Để chạy lâu khi khoá màn hình, đặt quyền Vị trí của iReloc thành \"Luôn luôn\" trong Cài đặt iOS.";
+"settings.section.appearance" = "Bản đồ & Giao diện";
+"settings.appearance" = "Giao diện";
+"settings.language" = "Ngôn ngữ";
+"settings.language.system" = "Theo hệ thống";
+"settings.map_source" = "Nguồn bản đồ";
+"settings.apple_map_style" = "Kiểu Apple Maps";
+"settings.appearance.footer" = "Mặc định dùng Apple Maps (MapKit). Chuyển sang Đường phố toàn cầu, OpenStreetMap hoặc Vệ tinh toàn cầu để dùng tile WGS-84 quốc tế thuần.";
+"settings.section.shortcuts" = "Phím tắt";
+"settings.shortcuts.start_summary" = "Chọn yêu thích → Bắt đầu GPS → Nhảy tới Dịch vụ định vị để xoá bộ nhớ đệm";
+"settings.shortcuts.stop_summary" = "Dừng GPS → Gắn bộ đếm PiP 7 giây & nhảy tới Dịch vụ định vị để về GPS thật";
+"settings.shortcuts.open_app" = "Mở Phím tắt của Apple";
+"settings.shortcuts.copy_prefs_title" = "Sao chép liên kết sâu Dịch vụ định vị";
+"settings.shortcuts.copied" = "Đã sao chép";
+"settings.shortcuts.footer" = "Tìm iReloc trong app Phím tắt để thêm hai tác vụ này. Để nối tiếp tác vụ Mở URL của Phím tắt, truyền prefs:root=Privacy&path=LOCATION sau Bắt đầu vị trí ảo.";
+
+/* Map Picker */
+"map.search.placeholder" = "Tìm địa điểm hoặc vĩ, kinh";
+"map.search.clear" = "Xoá tìm kiếm";
+"map.search.manual" = "Nhập toạ độ thủ công";
+"map.menu.source" = "Nguồn bản đồ";
+"map.menu.style" = "Kiểu Apple Maps";
+"map.menu.coordinates" = "Toạ độ";
+"map.menu.manual_input" = "Nhập toạ độ";
+"map.pin.active" = "Vị trí đang hoạt động";
+"map.pin.pending" = "Vị trí chờ";
+"map.unknown_place" = "Địa điểm không rõ";
+"map.selected_place" = "Vị trí đã chọn";
+"map.geocoding" = "Đang tìm địa chỉ…";
+"map.wgs84_coord" = "Toạ độ WGS-84";
+
+"map.status.confirmed" = "GPS phụ kiện đang hoạt động ✓";
+"map.status.pending_refresh" = "Cần làm mới · ACK %d";
+"map.status.switching" = "Đang khoá GPS · ACK %d";
+"map.status.auth_refresh" = "Đã xác thực · Cần làm mới";
+"map.status.auth_waking" = "Đã xác thực · Đang đăng ký…";
+"map.status.connecting" = "Đang bắt đầu định vị…";
+"map.status.idle" = "Sẵn sàng";
+
+"map.altitude.resolving" = "Độ cao…";
+"map.altitude.value" = "Cao %.1fm";
+
+"map.interrupted.title" = "Phiên trước bị gián đoạn";
+"map.interrupted.subtitle" = "Tiếp tục vị trí lần trước: %@";
+
+"map.stop_confirm.title" = "Dừng mô phỏng và khôi phục vị trí thật?";
+"map.stop_confirm.button" = "Dừng & Khôi phục";
+"map.stop_confirm.message" = "Sau khi dừng, iOS sẽ chuyển về vị trí GPS thật của máy.";
+
+"map.permission.denied" = "Quyền Vị trí đang tắt; không kích hoạt được đăng ký phụ kiện.";
+"map.permission.reduced" = "Vị trí chính xác đang tắt; GPS phụ kiện có thể không khoá được hoặc bị trôi.";
+"map.restored.notice" = "Đã khôi phục vị trí GPS thật của máy";
+"map.last_error" = "Lỗi gần nhất: %@";
+
+"map.button.update_location" = "Cập nhật tới đây";
+"map.button.stop_restore" = "Dừng & Khôi phục";
+"map.button.start" = "Bắt đầu định vị";
+
+"map.restore.banner.stale" = "Phụ kiện đã ngắt, nhưng iOS vẫn giữ vị trí trước trong bộ nhớ đệm (thường gặp trong nhà). Chạm bên dưới để làm mới 1 chạm và khôi phục GPS thật.";
+"map.restore.banner.button" = "Làm mới Dịch vụ định vị 1 chạm (Khôi phục)";
+"map.restore.banner.working" = "Đã ngắt & gửi NMEA rỗng. Đang đánh thức GPS trong máy…";
+"map.restore.banner.refresh_now" = "Làm mới ngay";
+
+"map.live.confirmed.title" = "GPS phụ kiện đang hoạt động";
+"map.live.confirmed.subtitle" = "Đã xác minh nguồn ngoài. Chuyển sang app khác an toàn.";
+"map.live.waiting_sub.detail" = "Dịch vụ định vị đã sẵn sàng, nhưng iOS chưa chuyển sang. Chạm Làm mới ở dưới và làm theo hướng dẫn nổi 7 giây để kích hoạt.";
+"map.live.pending_lock.detail" = "Vị trí mới đã hoạt động, nhưng iOS vẫn hiện vị trí trước đó. Chạm Làm mới ở dưới và làm theo hướng dẫn nổi 7 giây để chuyển.";
+"map.live.pending_lock.distant_detail" = "Điểm đích cách vị trí thật hơn 15 km và iOS vẫn dùng vị trí trong bộ nhớ đệm. Chạm Làm mới ở dưới để tắt/bật Dịch vụ định vị nhằm áp dụng vị trí mới.";
+"map.live.refresh_button" = "Làm mới Dịch vụ định vị 1 chạm (hướng dẫn PiP)";
+"map.live.connecting" = "Đang tạo kênh phụ kiện cục bộ & xác thực MFi…";
+"map.live.waking_sub" = "Đã xác thực. Đang đánh thức đăng ký GPS phụ kiện của hệ thống…";
+"map.live.injecting" = "Đang phát NMEA tốc độ cao, chờ hệ thống khoá…";
+"map.live.force_refresh" = "Làm mới";
+
+"map.search.error.not_found" = "Không tìm thấy địa điểm khớp. Thử từ khoá khác.";
+"map.search.error.throttled" = "Tìm kiếm quá nhiều. Thử lại sau ít phút.";
+"map.search.error.network" = "Tìm kiếm thất bại. Kiểm tra kết nối mạng.";
+
+/* Places Sheet */
+"places.title" = "Đã lưu & Lộ trình";
+"places.picker" = "Danh mục";
+"places.tab.favorites" = "Địa điểm (%d)";
+"places.tab.routes" = "Lộ trình (%d)";
+"places.tab.recents" = "Gần đây (%d)";
+"places.save_current.header" = "Lưu vị trí đã chọn";
+"places.name.placeholder" = "Nhập tên";
+"places.favorites.header" = "Địa điểm đã lưu";
+"places.favorites.empty" = "Chưa có địa điểm đã lưu";
+"places.routes.save_current" = "Lưu lộ trình hiện tại";
+"places.routes.header" = "Lộ trình đã lưu";
+"places.routes.empty" = "Chưa có lộ trình đã lưu. Lên lộ trình và chạm biểu tượng dấu trang để lưu.";
+"places.routes.running_hint" = "Đang mô phỏng — chạm lộ trình đã lưu để dừng và chuyển.";
+"places.routes.switch_confirm.title" = "Dừng mô phỏng hiện tại & chuyển?";
+"places.routes.switch_confirm.action" = "Dừng & Tải";
+"places.routes.switch_confirm.message" = "Thao tác này sẽ dừng mô phỏng đang chạy và tải \"%@\".";
+"places.recents.header" = "Vị trí gần đây (tối đa 30)";
+"places.recents.empty" = "Chưa có vị trí gần đây";
+"places.rename.title" = "Đổi tên";
+"places.rename.placeholder" = "Tên mới";
+
+/* Mode & Trajectory Simulation */
+"mode.fixed" = "Ghim";
+"mode.route" = "Lộ trình";
+"route.creation.road" = "Đường";
+"route.creation.freehand" = "Vẽ tay";
+"route.freehand.banner" = "Vẽ trên bản đồ bằng 1 ngón (thả gần điểm đầu để đóng vòng)";
+"route.freehand.continue_banner" = "Vẽ tiếp từ chấm cuối màu xanh (2 ngón kéo/phóng; kết thúc gần điểm đầu xanh lá để đóng vòng)";
+"route.freehand.start_draw" = "Vẽ";
+"route.freehand.continue" = "Tiếp tục";
+"route.freehand.redraw" = "Vẽ lại";
+"route.freehand.stop_draw" = "Huỷ";
+"route.freehand.done" = "Xong";
+"route.freehand.drawing_title" = "Đang vẽ lộ trình tay…";
+"route.freehand.drawn_distance" = "Đã vẽ %@";
+"route.freehand.drawing_subtitle" = "Vẽ vòng hoặc đường trên bản đồ; chụm 2 ngón để phóng";
+"route.freehand.continue_subtitle" = "Vẽ tiếp để kéo dài điểm cuối · 2 ngón kéo/phóng";
+"route.presets.manage" = "Tất cả";
+"route.freehand.empty_title" = "Mô phỏng lộ trình vẽ tay";
+"route.freehand.empty_subtitle" = "Hợp cho vòng sân vận động & vòng công viên — chạm Vẽ để phác trên bản đồ";
+"route.freehand.ready_title" = "Lộ trình vẽ tay · %@";
+"route.freehand.ready_loop_title" = "Vòng vẽ tay · %@";
+"route.freehand.ready_subtitle" = "%@ · Ước tính %@";
+"route.search.placeholder" = "Tìm để thêm điểm đầu, điểm dừng hoặc đích";
+"route.preset.walking" = "Đi bộ";
+"route.preset.running" = "Chạy";
+"route.preset.cycling" = "Đạp xe";
+"route.preset.driving" = "Lái xe";
+"route.loop.once" = "Dừng ở cuối";
+"route.loop.round_trip" = "Đi-về";
+"route.loop.closed" = "Vòng kín";
+"route.realistic.short" = "Tự nhiên";
+"route.speed.label" = "Tốc độ";
+"route.pace.label" = "Pace đích";
+"route.pace.target_short" = "Đích %@";
+"route.pace.sheet_title" = "Pace tuỳ chọn";
+"route.speed.sheet_title" = "Tốc độ tuỳ chọn";
+"route.pace.custom_header" = "Pace chính xác (mỗi km)";
+"route.pace.minutes" = "Phút";
+"route.pace.seconds" = "Giây";
+"route.pace.presets_header" = "Pace nhanh có sẵn";
+"route.pace.kmh_header" = "Tốc độ trực tiếp (km/h)";
+"route.button.start" = "Bắt đầu mô phỏng lộ trình";
+"route.button.pause" = "Tạm dừng";
+"route.button.resume" = "Tiếp tục";
+"route.pin.start" = "Bắt đầu";
+"route.pin.end" = "Đích";
+"route.pin.via" = "Dừng %d";
+"route.planning.calculating" = "Đang dẫn đường theo đường…";
+"route.planning.empty_title" = "Mô phỏng lộ trình đường";
+"route.planning.empty_subtitle" = "Chạm bản đồ hoặc tìm ở trên để thêm điểm đầu & cuối";
+"route.planning.need_end_title" = "Đã đặt điểm đầu · Chạm bản đồ chọn đích";
+"route.planning.start_selected" = "Bắt đầu: %@";
+"route.planning.ready_title" = "Lộ trình đường · %@";
+"route.planning.ready_subtitle" = "%d điểm dừng · Ước tính %@";
+"route.notice.straight_fallback" = "Dẫn đường không khả dụng ở đây; đã chuyển sang nội suy thẳng";
+"route.notice.partial_fallback" = "Một số đoạn đã chuyển sang nội suy thẳng";
+"route.status.waiting_lock" = "Đang chờ khoá điểm bắt đầu…";
+"route.status.waiting_relock" = "Mất khoá hệ thống — đang giữ vị trí đến khi khoá lại…";
+"route.status.moving" = "Đang mô phỏng lộ trình";
+"route.status.moving_lap" = "Đang mô phỏng · Vòng %d";
+"route.status.paused" = "Đã tạm dừng lộ trình (đang giữ vị trí)";
+"route.status.completed" = "Đã đến đích (đang giữ)";
+"route.eta.done" = "Đã đến nơi";
+"route.save.title" = "Lưu lộ trình";
+"route.save.placeholder" = "Tên lộ trình";
+"route.save.message" = "Lưu hình học đường đã lên, preset, tốc độ và chế độ vòng.";
+
+/* GPX Import & Export */
+"gpx.action.import" = "Nhập file GPX";
+"gpx.action.import_short" = "Nhập GPX";
+"gpx.action.export" = "Xuất file GPX";
+"gpx.action.export_short" = "GPX";
+"gpx.error.unreadable" = "Không đọc được file GPX đã chọn.";
+"gpx.error.too_large" = "File GPX vượt giới hạn 20 MB.";
+"gpx.error.invalid_xml" = "Định dạng XML GPX không hợp lệ: %@";
+"gpx.error.no_coordinates" = "Không tìm thấy toạ độ hợp lệ trong file GPX này.";
+"gpx.error.stop_session_first" = "Dừng mô phỏng lộ trình đang chạy trước khi nhập file GPX.";
+
+/* Backup & Migration (JSON) */
+"settings.section.backup" = "Sao lưu & Chuyển dữ liệu";
+"settings.backup.footer" = "Xuất mọi địa điểm và lộ trình đã lưu thành bản sao lưu JSON để chuyển máy hoặc chia sẻ. Nhập sẽ gộp an toàn không trùng; cũng nhập trực tiếp track GPX tại đây.";
+"backup.action.export" = "Xuất địa điểm & lộ trình (JSON)";
+"backup.action.import" = "Nhập bản sao lưu (JSON)";
+"backup.action.import_any" = "Nhập bản sao lưu hoặc GPX";
+"backup.export.summary" = "%d địa điểm · %d lộ trình";
+"backup.import.subtitle" = "Hỗ trợ bản sao lưu JSON của iReloc & file GPX";
+"backup.import.success" = "Nhập xong: đã thêm %d địa điểm và %d lộ trình.";
+"backup.import.success_with_updates" = "Nhập xong: đã thêm %d địa điểm và %d lộ trình (%d đã cập nhật).";
+"backup.error.unreadable" = "Không đọc được file sao lưu đã chọn.";
+"backup.error.too_large" = "File sao lưu vượt giới hạn 20 MB.";
+"backup.error.invalid_format" = "Định dạng JSON sao lưu không hợp lệ: %@";
+"backup.error.empty" = "Không tìm thấy địa điểm hay lộ trình hợp lệ trong file sao lưu này.";
+"backup.error.nothing_to_export" = "Chưa có địa điểm hay lộ trình đã lưu để xuất.";
+
+/* Starter Favorites */
+"favorite.tokyo_station.name" = "Ga Tokyo";
+"favorite.tokyo_station.subtitle" = "Chiyoda, Tokyo, Nhật Bản";
+"favorite.taipei_101.name" = "Taipei 101";
+"favorite.taipei_101.subtitle" = "Quận Tín Nghĩa, Đài Bắc";
+
+/* Manual Coordinate Sheet */
+"manual.title" = "Nhập toạ độ";
+"manual.section.header" = "Toạ độ & Độ cao";
+"manual.datum.label" = "Hệ toạ độ";
+"manual.datum.wgs84" = "WGS-84 (GPS / Toàn cầu)";
+"manual.datum.gcj02" = "GCJ-02 (bản đồ Trung Quốc)";
+"manual.lat.placeholder" = "Vĩ độ (-90 ~ 90)";
+"manual.lon.placeholder" = "Kinh độ (-180 ~ 180)";
+"manual.alt.placeholder" = "Độ cao (m, để trống để tự lấy)";
+"manual.footer.invalid" = "Nhập vĩ độ hợp lệ (-90 ~ 90), kinh độ (-180 ~ 180) và độ cao (-500 ~ 50000 m).";
+"manual.footer.hint" = "Chuẩn GPS toàn cầu WGS-84. Để trống độ cao để tự lấy độ cao địa hình.";
+"manual.footer.gcj02_hint" = "Tự đổi toạ độ GCJ-02 (Amap/Tencent) ở Trung Quốc đại lục sang WGS-84; toạ độ nước ngoài giữ nguyên.";
+"manual.favorite.header" = "Lưu vào yêu thích (tuỳ chọn)";
+"manual.favorite.placeholder" = "Tên địa điểm";
+
+/* Protocol Logs & Telemetry */
+"logs.title" = "Đo lường & Nhật ký";
+"logs.category.all" = "Tất cả";
+"logs.category.nmea" = "NMEA";
+"logs.category.errors" = "Lỗi";
+"logs.events_count" = "%d sự kiện";
+"logs.empty.title" = "Không có sự kiện giao thức";
+"logs.empty.subtitle" = "Bắt đầu một phiên định vị để xem bắt tay iAP2 và luồng NMEA trực tiếp.";
+"logs.search.prompt" = "Lọc sự kiện (vd FFFA / acknowledged)";
+"logs.telemetry.title" = "Đo lường CoreLocation trực tiếp";
+"logs.telemetry.monitoring" = "Đang đọc nguồn vị trí trực tiếp do iOS báo";
+"logs.telemetry.idle" = "Kiểm tra iOS có nhận GPS ngoài không";
+"logs.telemetry.start" = "Theo dõi";
+"logs.telemetry.coords" = "Vĩ / Kinh";
+"logs.telemetry.acc_alt" = "Độ chính xác / Độ cao";
+"logs.telemetry.simulated" = "Mô phỏng phần mềm";
+"logs.telemetry.accessory" = "Phụ kiện";
+"logs.telemetry.hint" = "Chạm \"Theo dõi\" ở trên để xem cờ sourceInformation của iOS theo thời gian thực.";
+
+/* PiP Location Refresh Guide */
+"pip.header" = "iReloc · Làm mới vị trí";
+"pip.step_badge" = "Bước %d/3 · Trực tiếp";
+"pip.preparing.headline" = "Đang chuẩn bị làm mới vị trí…";
+"pip.preparing.subtitle" = "Làm theo hướng dẫn nổi để tắt/bật Dịch vụ định vị";
+"pip.step1.headline" = "① Tắt Dịch vụ định vị";
+"pip.step1.subtitle" = "Quyền riêng tư & Bảo mật → Dịch vụ định vị\nĐếm ngược tự động 7 giây bắt đầu khi đã tắt";
+"pip.step1.subtitle_seconds" = "Quyền riêng tư & Bảo mật → Dịch vụ định vị\nĐếm ngược tự động %d giây bắt đầu khi đã tắt";
+"pip.step1.distant_subtitle_seconds" = "Quyền riêng tư & Bảo mật → Dịch vụ định vị\nBộ đếm tự động %d giây; đồng thời TẮT Wi-Fi trong Cài đặt";
+"pip.step1.restore.subtitle" = "Quyền riêng tư & Bảo mật → Dịch vụ định vị\nXoá bộ nhớ đệm; đếm ngược 7 giây bắt đầu khi đã tắt";
+"pip.step2.headline" = "② Đang xoá bộ nhớ đệm vị trí hệ thống";
+"pip.step2.restore.headline" = "② Đang xoá bộ nhớ đệm phụ kiện";
+"pip.step2.subtitle" = "Giữ Dịch vụ định vị TẮT đến khi hết giờ";
+"pip.step3.enable.headline" = "③ Bật Dịch vụ định vị";
+"pip.step3.enable.subtitle" = "iReloc sẽ tự khoá GPS phụ kiện";
+"pip.step3.restore.subtitle" = "iOS sẽ chuyển về GPS thật ngay";
+"pip.step3.reopened.headline" = "③ Đã bật lại Dịch vụ định vị";
+"pip.step3.reopened.subtitle" = "Đang khoá GPS phụ kiện, chờ 1–2 giây…";
+"pip.step3.subscribed.headline" = "③ Đã đăng ký GPS phụ kiện";
+"pip.step3.subscribed.subtitle" = "Đang khoá toạ độ đích, chờ 1–2 giây…";
+"pip.step3.retry_longer.headline" = "Vẫn đang khoá · Tắt lại lần nữa";
+"pip.step3.retry_longer.subtitle" = "Tắt Dịch vụ định vị lại trong %d giây & kiểm tra Wi-Fi đã TẮT trong Cài đặt";
+"pip.step3.restoring.headline" = "③ Đang lấy GPS thật…";
+"pip.step3.restoring.subtitle" = "Đã bật lại Dịch vụ định vị, chờ 1–2 giây";
+"pip.countdown.seconds" = "%d giây";
+"pip.countdown.now" = "Bật lại ngay!";
+"pip.finish.succeeded.headline" = "GPS phụ kiện đang hoạt động";
+"pip.finish.succeeded.message" = "Đã khoá \"%@\". Chuyển sang app bất kỳ an toàn.";
+"pip.finish.restored.headline" = "Đã khôi phục GPS thật";
+"pip.finish.restored.message" = "Đã chuyển về GPS của máy. Chuyển app an toàn.";
+"pip.finish.cancelled.headline" = "Đã huỷ làm mới vị trí";
+"pip.finish.stopped.message" = "Đã dừng phiên định vị";
+
+/* Errors */
+"error.mfi_unavailable" = "Thành phần xác thực phụ kiện tích hợp không khả dụng. Hãy cài lại app.";
+"error.virtual.no_framework" = "Không tải được CoreAccessories trên phiên bản iOS này.";
+"error.virtual.no_client" = "Không tìm thấy ACCTransportClient tương thích trên phiên bản iOS này.";
+"error.virtual.incompatible_abi" = "Giao diện phụ kiện ảo không tương thích: %@";
+"error.virtual.socketpair" = "Socketpair phụ kiện ảo thất bại: %s";
+"error.virtual.create_conn" = "Hệ thống từ chối tạo kết nối phụ kiện ảo. Kiểm tra nhật ký giao thức.";
+"error.virtual.create_endpoint" = "Hệ thống từ chối tạo hoặc công bố điểm cuối ảo iAP2.";
+"error.virtual.no_detection" = "Điểm cuối ảo không trả phản hồi phát hiện iAP2.";
+
+/* App Intents & Shortcuts */
+"intent.error.permission_denied" = "iReloc chưa có quyền Vị trí. Mở iReloc và đặt quyền Vị trí thành \"Luôn luôn\" trong Cài đặt iOS.";
+"intent.entity.favorite" = "Địa điểm đã lưu";
+"intent.param.favorite" = "Địa điểm đã lưu";
+"intent.param.auto_jump_settings" = "Tự nhảy tới Dịch vụ định vị";
+"intent.prompt.choose_favorite" = "Bạn muốn mô phỏng lộ trình đã lưu nào?";
+
+"intent.start_favorite.title" = "Bắt đầu lộ trình";
+"intent.start_favorite.desc" = "Bắt đầu định vị";
+"intent.start_favorite.short" = "Chọn lộ trình đã lưu và bắt đầu mô phỏng quỹ đạo ngay, tuỳ chọn hướng dẫn làm mới PiP và nhảy tới Dịch vụ định vị.";
+"Locate ${place} and refresh cache" = "Định vị ${place} và làm mới bộ nhớ đệm";
+
+"intent.stop.title" = "Dừng vị trí ảo";
+"intent.stop.desc" = "Dừng định vị";
+"intent.stop.short" = "Dừng vị trí ảo";
+"Stop virtual location and refresh cache" = "Dừng vị trí ảo và làm mới bộ nhớ đệm";
+
+/* Joystick (Free-Roam) */
+"mode.joystick" = "Cần điều khiển";
+"joystick.button.start" = "Bắt đầu chế độ cần điều khiển";
+"joystick.cruise.lock" = "Khoá hành trình";
+"joystick.cruise.locked" = "Đang hành trình";
+"joystick.cruise.unlock" = "Dừng hành trình";
+"joystick.idle.title" = "Cần điều khiển · %@";
+"joystick.idle.subtitle" = "Chạm bản đồ để chọn điểm bắt đầu, rồi bắt đầu để lái 360°";
+"joystick.speed.label" = "Tốc độ cần điều khiển";
+"joystick.status.waiting_lock" = "Đang chờ khoá điểm bắt đầu…";
+"joystick.status.cruising" = "Đang hành trình bằng cần điều khiển (đã khoá hướng)";
+"joystick.status.moving" = "Cần điều khiển đang di chuyển";
+"joystick.status.ready" = "Cần điều khiển sẵn sàng · Kéo núm để di chuyển";
+
+/* Route Goals, Brief Stops & Mid-Route Start */
+"route.goal.none" = "Không giới hạn";
+"route.goal.distance" = "Quãng đường";
+"route.goal.laps" = "Vòng";
+"route.goal.title" = "Mục tiêu dừng & Dừng ngắn";
+"route.goal.mode.label" = "Mục tiêu tự dừng";
+"route.goal.section.header" = "Điều kiện tự dừng";
+"route.goal.section.footer" = "Tự dừng và giữ vị trí khi đạt quãng đường tích luỹ hoặc số vòng đích.";
+"route.goal.chip.none" = "Mục tiêu: Tắt";
+"route.goal.chip.distance" = "Mục tiêu %.1f km";
+"route.goal.chip.laps" = "Mục tiêu %d vòng";
+"route.goal.distance.header" = "Quãng đường đích";
+"route.goal.distance.value" = "Dừng ở %.1f km";
+"route.goal.laps.header" = "Số vòng đích";
+"route.goal.laps.value" = "Dừng sau %d vòng";
+"route.goal.laps.short" = "%d vòng";
+"route.goal.laps.once_hint" = "Chuyển chế độ vòng sang Đi-về hoặc Vòng kín cho mục tiêu nhiều vòng.";
+"route.brief_stops.short" = "Dừng ngắn";
+"route.brief_stops.title" = "Dừng ngắn thực tế";
+"route.brief_stops.subtitle" = "Thỉnh thoảng dừng 4–15 giây mô phỏng đèn giao thông hoặc nghỉ uống nước";
+"route.start_progress.label" = "Bắt đầu tại";
+"route.status.brief_stop" = "Tạm dừng ngắn (giao thông / nghỉ)…";
+"route.status.moving_lap_goal" = "Đang mô phỏng · Vòng %d/%d";
+
+/* Distant Location Warning & Anti-Snapback Proxy Rules */
+"map.distant.warning" = "%@ so với vị trí thật (>15 km) và có thể bị bật lại. Dùng Chế độ máy bay (tắt Wi-Fi trong Cài đặt) hoặc chạm Quy tắc proxy ở bên phải.";
+"map.distant.rules_button" = "Quy tắc proxy";
+"settings.refresh_countdown.title" = "Đếm ngược làm mới PiP";
+"settings.refresh_countdown.auto" = "Tự động (7 giây / 18 giây)";
+"settings.refresh_countdown.seconds" = "%d giây";
+"route.action.reverse" = "Đảo ngược lộ trình";
+"settings.proxy_rules.title" = "Quy tắc proxy chống bật lại";
+"settings.proxy_rules.subtitle" = "Quy tắc gs-loc an toàn cho Surge / Shadowrocket / Loon";
+"settings.shortcuts.route_summary" = "Chọn lộ trình đã lưu và bắt đầu mô phỏng quỹ đạo ngay";
+"settings.shortcuts.coord_summary" = "Truyền vĩ độ/kinh độ tuỳ chọn (WGS-84 hoặc GCJ-02) từ tự động hoá";
+
+"proxy_rules.title" = "Quy tắc chống bật lại";
+"proxy_rules.intro.title" = "Ổn định khoá khoảng cách xa (>15 km)";
+"proxy_rules.intro.body" = "Chặn điểm cuối xác minh Wi-Fi/Cell gs-loc của Apple giúp toạ độ xa không bị bật lại mà không cần bật Chế độ máy bay.";
+"proxy_rules.format.header" = "Định dạng quy tắc";
+"proxy_rules.format.label" = "App proxy";
+"proxy_rules.copy" = "Sao chép quy tắc";
+"proxy_rules.copied" = "Đã sao chép";
+"proxy_rules.export_file" = "Xuất file module / plugin";
+"proxy_rules.warning.footer" = "Chỉ chặn gs-loc.apple.com và gs-loc-cn.apple.com. KHÔNG chặn toàn bộ ls.apple.com, nếu không tile Apple Maps, tìm kiếm và dẫn đường sẽ ngừng hoạt động.";
+
+/* Places Search, Grouping & Full Editor */
+"places.search.placeholder" = "Tìm địa điểm đã lưu, nhóm hoặc lộ trình";
+"places.search.empty" = "Không có mục khớp";
+"places.group.all" = "Tất cả";
+"places.group.ungrouped" = "Chưa nhóm";
+"places.action.edit" = "Sửa";
+"places.edit.title" = "Sửa địa điểm đã lưu";
+"places.edit.section.basic" = "Chi tiết & Nhóm";
+"places.edit.group.placeholder" = "Nhãn nhóm (tuỳ chọn, vd Công việc / Chạy / Game)";
+"places.edit.note.placeholder" = "Ghi chú (tuỳ chọn)";
+"places.edit.address.placeholder" = "Địa chỉ / Phụ đề";
+"places.action.copy_coords" = "Sao chép toạ độ";
+"places.action.locate" = "Chọn địa điểm";
+"places.action.add_waypoint" = "Thêm làm điểm dừng";
+"places.action.load_route" = "Tải lộ trình";
+"places.action.add_favorite" = "Lưu vào địa điểm";
+"places.saved_badge" = "Đã lưu";
+"places.active_badge" = "Đang hoạt động";
+"places.gpx.import_subtitle" = "Nhập track hoặc điểm dừng GPX 1.0 / 1.1";
+
+/* Extended App Intents */
+"intent.error.invalid_coordinate" = "Toạ độ không hợp lệ. Vĩ độ phải từ -90 đến 90, kinh độ từ -180 đến 180.";
+"intent.error.route_not_found" = "Không tìm thấy lộ trình đã lưu. Hãy lưu một lộ trình trong iReloc trước.";
+"intent.entity.route" = "Lộ trình đã lưu";
+"intent.param.route" = "Lộ trình đã lưu";
+"intent.param.show_refresh_guide" = "Bạn muốn định vị địa điểm đã lưu nào?";
+"intent.param.latitude" = "Vĩ độ";
+"intent.param.longitude" = "Kinh độ";
+"intent.param.altitude" = "Độ cao (m)";
+"intent.param.place_name" = "Tên địa điểm";
+"intent.param.is_gcj02" = "Dữ liệu nhập là GCJ-02 (bản đồ Trung Quốc)";
+"intent.prompt.choose_route" = "Bơm GPS ảo tại vĩ độ và kinh độ tuỳ chọn (hỗ trợ WGS-84 và GCJ-02), phù hợp cho Phím tắt và tự động hoá NFC.";
+"intent.start_route.title" = "Ngắt phụ kiện ảo, chạy bộ đếm khôi phục PiP 7 giây và nhảy thẳng tới Dịch vụ định vị iOS để xoá bộ nhớ đệm còn sót.";
+"intent.start_route.desc" = "Bắt đầu lộ trình đã lưu";
+"intent.start_route.short" = "Bắt đầu vị trí ảo";
+"Start route ${route}" = "Bắt đầu lộ trình ${route}";
+"intent.start_coord.title" = "Chọn địa điểm yêu thích, bật GPS ảo, chạy bộ đếm làm mới PiP 7 giây và nhảy tới Dịch vụ định vị iOS để xoá bộ nhớ đệm (cũng xuất URL prefs:).";
+"intent.start_coord.desc" = "Bắt đầu định vị tại toạ độ";
+"Locate at (${latitude}, ${longitude})" = "Định vị tại (${latitude}, ${longitude})";
+
+/* Stitch UI Redesign */
+"joystick.card.start_coords" = "Bắt đầu · Toạ độ trực tiếp";
+"joystick.card.traveled" = "Đã đi";
+"joystick.heading.live" = "Hướng trực tiếp";
+"places.count.items" = "%d mục";
+"places.gpx.select_file" = "Chọn file";
+"places.tab.favorites_short" = "Yêu thích";
+"places.tab.points_only" = "Địa điểm";
+"places.tab.routes_only" = "Lộ trình & Track";
+"proxy_rules.badge.safe_maps" = "Bản đồ nguyên vẹn";
+"proxy_rules.checklist.block" = "Chặn bật lại vị trí qua Wi-Fi / IP";
+"proxy_rules.checklist.header" = "Danh sách kiểm tra an toàn";
+"proxy_rules.checklist.search" = "Giữ tìm địa điểm & tra địa chỉ ngược";
+"proxy_rules.checklist.tiles" = "Tile Apple Maps & vệ tinh tải bình thường";
+"proxy_rules.copy_client_cta" = "Sao chép quy tắc %@";
+"proxy_rules.copy_short" = "Sao chép";
+"proxy_rules.export_file_short" = "Xuất";
+"proxy_rules.snippet.header" = "Đoạn quy tắc";
+"route.freehand.drawn_compact" = "Đường vẽ tay đã sẵn trên bản đồ";
+"route.freehand.start_sim" = "Bắt đầu mô phỏng vẽ tay";
+"route.nodes.add" = "Thêm điểm dừng";
+"route.nodes.empty_hint" = "Chạm bản đồ hoặc tìm kiếm để thêm nút lộ trình";
+"route.nodes.header" = "Nút lộ trình";
+"route.pace.title_compact" = "Pace & Tốc độ";
+"route.speed.live_label" = "Tốc độ trực tiếp";
+"search.action.favorite_current" = "Yêu thích vị trí hiện tại";
+"search.action.favorited_current" = "Đã yêu thích vị trí hiện tại";
+"search.action.manage_favorites" = "Quản lý";
+"search.direct_coord.title" = "Tới toạ độ";
+"search.history.filter.fixed" = "Ghim";
+"search.loading" = "Đang tìm địa điểm…";
+"search.placeholder.full" = "Tìm địa điểm hoặc vĩ, kinh (31.23, 121.50)";
+"search.recent_queries.empty" = "Chưa có tìm kiếm gần đây";
+"search.scope.all" = "Mọi địa điểm";
+"search.scope.coords" = "Toạ độ";
+"search.section.recent_queries" = "Tìm kiếm gần đây";
+"search.section.simulation_history" = "Lịch sử mô phỏng";
+"search.target.add_node" = "Tìm địa điểm để thêm làm điểm dừng";
+"search.target.replace_node" = "Chọn địa điểm cho nút #%d · %@";
+
+"manual.smart_paste" = "Dán thông minh";
+"manual.swap" = "Đổi chỗ";
+"manual.datum.wgs84.short" = "WGS-84 GPS";
+"manual.datum.gcj02.short" = "GCJ-02 Amap";
+"manual.datum.bd09.short" = "BD-09 Baidu";
+"manual.lat.label" = "Vĩ";
+"manual.lon.label" = "Kinh";
+"manual.alt.label" = "Cao";
+"manual.lat.smart_placeholder" = "-90 ~ 90 (dán cả cặp được)";
+"manual.lon.range_placeholder" = "-180 ~ 180";
+"manual.alt.auto_placeholder" = "Để trống để tự lấy độ cao địa hình";
+"manual.footer.bd09_hint" = "Toạ độ BD-09 của Baidu Map; khi áp dụng sẽ đổi sang WGS-84 chuẩn. Để trống độ cao để tự lấy độ cao địa hình.";
+"manual.valid.ok" = "Toạ độ hợp lệ";
+"manual.valid.pasted" = "Đã đọc toạ độ từ bộ nhớ tạm";
+"manual.valid.clipboard_empty" = "Không tìm thấy toạ độ hợp lệ trong bộ nhớ tạm";
+"manual.valid.invalid" = "Nhập vĩ hợp lệ (-90~90) & kinh (-180~180)";
+"manual.favorite.auto_hint" = "Đặt tên là tự lưu";
+"manual.favorite.example_placeholder" = "Tên địa điểm (vd Văn phòng, Check-in)";
+"common.actions" = "Thêm thao tác";
+"settings.section.about" = "Giới thiệu";
+"settings.website.title" = "Trang web chính thức";
+"settings.update.title" = "Kiểm tra cập nhật";
+"settings.update.checking" = "Đang kiểm tra…";
+"settings.update.available_title" = "Có bản cập nhật";
+"settings.update.notes_header" = "Có gì mới";
+"settings.update.notes_empty" = "Không có ghi chú phát hành.";
+"settings.update.download" = "Tải bản cập nhật";
+"settings.update.later" = "Để sau";
+"settings.update.up_to_date_title" = "Bạn đã dùng bản mới nhất";
+"settings.update.up_to_date_message" = "Phiên bản v%@ là mới nhất.";
+"settings.update.error_title" = "Kiểm tra cập nhật thất bại";
+"settings.update.no_release" = "Chưa có GitHub Release nào được phát hành.";
+"settings.update.open_releases" = "Mở trang Releases";
+"settings.update.forced_title" = "Cần cập nhật";
+"settings.update.forced_banner" = "Phiên bản này không còn được hỗ trợ. Hãy cập nhật để tiếp tục.";
+"settings.update.fallback_download" = "Tải dự phòng (GitHub)";
+"settings.update.new_badge" = "Mới";
