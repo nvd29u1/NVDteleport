@@ -53,7 +53,7 @@
 "settings.background_mode.always" = "Giữ nền bằng vị trí gốc đã sẵn sàng";
 "settings.background_mode.upgrade_hint" = "Đặt quyền Vị trí thành \"Luôn luôn\" để ổn định nhất khi chạy lâu";
 "settings.background_mode.action" = "Cài đặt";
-"settings.background_mode.footer" = "Để chạy lâu khi khoá màn hình, đặt quyền Vị trí của iReloc thành \"Luôn luôn\" trong Cài đặt iOS.";
+"settings.background_mode.footer" = "Để chạy lâu khi khoá màn hình, đặt quyền Vị trí của NVDteleport thành \"Luôn luôn\" trong Cài đặt iOS.";
 "settings.section.appearance" = "Bản đồ & Giao diện";
 "settings.appearance" = "Giao diện";
 "settings.language" = "Ngôn ngữ";
@@ -67,7 +67,7 @@
 "settings.shortcuts.open_app" = "Mở Phím tắt của Apple";
 "settings.shortcuts.copy_prefs_title" = "Sao chép liên kết sâu Dịch vụ định vị";
 "settings.shortcuts.copied" = "Đã sao chép";
-"settings.shortcuts.footer" = "Tìm iReloc trong app Phím tắt để thêm hai tác vụ này. Để nối tiếp tác vụ Mở URL của Phím tắt, truyền prefs:root=Privacy&path=LOCATION sau Bắt đầu vị trí ảo.";
+"settings.shortcuts.footer" = "Tìm NVDteleport trong app Phím tắt để thêm hai tác vụ này. Để nối tiếp tác vụ Mở URL của Phím tắt, truyền prefs:root=Privacy&path=LOCATION sau Bắt đầu vị trí ảo.";
 
 /* Map Picker */
 "map.search.placeholder" = "Tìm địa điểm hoặc vĩ, kinh";
@@ -238,7 +238,7 @@
 "backup.action.import" = "Nhập bản sao lưu (JSON)";
 "backup.action.import_any" = "Nhập bản sao lưu hoặc GPX";
 "backup.export.summary" = "%d địa điểm · %d lộ trình";
-"backup.import.subtitle" = "Hỗ trợ bản sao lưu JSON của iReloc & file GPX";
+"backup.import.subtitle" = "Hỗ trợ bản sao lưu JSON của NVDteleport & file GPX";
 "backup.import.success" = "Nhập xong: đã thêm %d địa điểm và %d lộ trình.";
 "backup.import.success_with_updates" = "Nhập xong: đã thêm %d địa điểm và %d lộ trình (%d đã cập nhật).";
 "backup.error.unreadable" = "Không đọc được file sao lưu đã chọn.";
@@ -288,7 +288,7 @@
 "logs.telemetry.hint" = "Chạm \"Theo dõi\" ở trên để xem cờ sourceInformation của iOS theo thời gian thực.";
 
 /* PiP Location Refresh Guide */
-"pip.header" = "iReloc · Làm mới vị trí";
+"pip.header" = "NVDteleport · Làm mới vị trí";
 "pip.step_badge" = "Bước %d/3 · Trực tiếp";
 "pip.preparing.headline" = "Đang chuẩn bị làm mới vị trí…";
 "pip.preparing.subtitle" = "Làm theo hướng dẫn nổi để tắt/bật Dịch vụ định vị";
@@ -301,7 +301,7 @@
 "pip.step2.restore.headline" = "② Đang xoá bộ nhớ đệm phụ kiện";
 "pip.step2.subtitle" = "Giữ Dịch vụ định vị TẮT đến khi hết giờ";
 "pip.step3.enable.headline" = "③ Bật Dịch vụ định vị";
-"pip.step3.enable.subtitle" = "iReloc sẽ tự khoá GPS phụ kiện";
+"pip.step3.enable.subtitle" = "NVDteleport sẽ tự khoá GPS phụ kiện";
 "pip.step3.restore.subtitle" = "iOS sẽ chuyển về GPS thật ngay";
 "pip.step3.reopened.headline" = "③ Đã bật lại Dịch vụ định vị";
 "pip.step3.reopened.subtitle" = "Đang khoá GPS phụ kiện, chờ 1–2 giây…";
@@ -331,7 +331,7 @@
 "error.virtual.no_detection" = "Điểm cuối ảo không trả phản hồi phát hiện iAP2.";
 
 /* App Intents & Shortcuts */
-"intent.error.permission_denied" = "iReloc chưa có quyền Vị trí. Mở iReloc và đặt quyền Vị trí thành \"Luôn luôn\" trong Cài đặt iOS.";
+"intent.error.permission_denied" = "NVDteleport chưa có quyền Vị trí. Mở NVDteleport và đặt quyền Vị trí thành \"Luôn luôn\" trong Cài đặt iOS.";
 "intent.entity.favorite" = "Địa điểm đã lưu";
 "intent.param.favorite" = "Địa điểm đã lưu";
 "intent.param.auto_jump_settings" = "Tự nhảy tới Dịch vụ định vị";
@@ -429,7 +429,7 @@
 
 /* Extended App Intents */
 "intent.error.invalid_coordinate" = "Toạ độ không hợp lệ. Vĩ độ phải từ -90 đến 90, kinh độ từ -180 đến 180.";
-"intent.error.route_not_found" = "Không tìm thấy lộ trình đã lưu. Hãy lưu một lộ trình trong iReloc trước.";
+"intent.error.route_not_found" = "Không tìm thấy lộ trình đã lưu. Hãy lưu một lộ trình trong NVDteleport trước.";
 "intent.entity.route" = "Lộ trình đã lưu";
 "intent.param.route" = "Lộ trình đã lưu";
 "intent.param.show_refresh_guide" = "Bạn muốn định vị địa điểm đã lưu nào?";
@@ -506,8 +506,8 @@
 "manual.favorite.auto_hint" = "Đặt tên là tự lưu";
 "manual.favorite.example_placeholder" = "Tên địa điểm (vd Văn phòng, Check-in)";
 "common.actions" = "Thêm thao tác";
-"settings.section.about" = "Giới thiệu";
-"settings.website.title" = "Trang web chính thức";
+"settings.section.about" = "Giới thiệu · github.com/nvd29u1/NVDteleport";
+"settings.website.title" = "Trang web chính thức · Copyright by iReloc";
 "settings.update.title" = "Kiểm tra cập nhật";
 "settings.update.checking" = "Đang kiểm tra…";
 "settings.update.available_title" = "Có bản cập nhật";
