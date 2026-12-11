@@ -60,18 +60,15 @@
 		12FF5C7453C84503EAC36E3A /* DocumentPickerSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentPickerSheet.swift; sourceTree = "<group>"; };
 		13E1BDDC6F69F7661814DDED /* iReloc.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = iReloc.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		1C6DDBD342F1C916076F9767 /* iRelocViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iRelocViewModel.swift; sourceTree = "<group>"; };
-		210A4987E0EE5541974C526D /* zh-Hant */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "zh-Hant.lproj/Localizable.strings"; sourceTree = "<group>"; };
 		243F6BA6F95B0D97994C1233 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
 		282B6D89775807630444C80D /* MapPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapPickerView.swift; sourceTree = "<group>"; };
 		30D198F0FE77ABE0B9D20DD0 /* CoreLocation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreLocation.framework; path = System/Library/Frameworks/CoreLocation.framework; sourceTree = SDKROOT; };
 		3207FC3726AA78AB6EAE74FD /* NMEAGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMEAGenerator.swift; sourceTree = "<group>"; };
 		36E24B598C1B30003A3C0EF5 /* CredentialStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CredentialStore.swift; sourceTree = "<group>"; };
 		3ECF3293EB5D83C9E499717A /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
-		42571E82F0E3EFF90636C838 /* ko */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ko; path = ko.lproj/Localizable.strings; sourceTree = "<group>"; };
 		4B8AC470A1B9095562DD19D0 /* AppIntents.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppIntents.framework; path = System/Library/Frameworks/AppIntents.framework; sourceTree = SDKROOT; };
 		4C874229E3E053F41DFD8F97 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		5C76D1231C5A76F1C1370733 /* NominatimSearchClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NominatimSearchClient.swift; sourceTree = "<group>"; };
-		5DD922CF32656EACF11711AB /* zh-Hant */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "zh-Hant.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
 		5F8870172D10752D936BB2AC /* RLASN1DER.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RLASN1DER.m; sourceTree = "<group>"; };
 		6460BB97DBA55974521C7A38 /* LiveCoreLocationMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveCoreLocationMonitor.swift; sourceTree = "<group>"; };
 		69C235A7F39E931C9AD60C6D /* RLVirtualAccessoryTransport.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RLVirtualAccessoryTransport.h; sourceTree = "<group>"; };
@@ -81,23 +78,17 @@
 		70F26D8008DB5C06E5476DAD /* JoystickPadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JoystickPadView.swift; sourceTree = "<group>"; };
 		71AA41D6EFFA91FF9C2768AF /* RLIntegrityGuard.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RLIntegrityGuard.h; sourceTree = "<group>"; };
 		73644F601FD203E06A28AE0F /* iRelocAppIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iRelocAppIntents.swift; sourceTree = "<group>"; };
-		8A4243E5A9E89C75119A2CC4 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
 		A1B2C3D4E5F60718293A4B5C /* vi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = vi; path = vi.lproj/Localizable.strings; sourceTree = "<group>"; };
 		8BE41605C2C4BA67FF7B7D50 /* AntiSnapbackRulesSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AntiSnapbackRulesSheet.swift; sourceTree = "<group>"; };
 		8CE14AD19A41F59B711EC5BF /* RLMFiSigner.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RLMFiSigner.m; sourceTree = "<group>"; };
 		8E983E05157545A0486F12A9 /* ProtocolLogsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProtocolLogsView.swift; sourceTree = "<group>"; };
-		940D967E61327CEA01707EA6 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/Localizable.strings; sourceTree = "<group>"; };
 		9995B1A3F0E5AE4EB7408352 /* TrajectoryEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrajectoryEngine.swift; sourceTree = "<group>"; };
 		A06DA8523BF3CCC4C56369CC /* AccessoryLocationSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessoryLocationSession.swift; sourceTree = "<group>"; };
 		A866494D268F8EB608E5BEC4 /* RLStreamSocket.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RLStreamSocket.h; sourceTree = "<group>"; };
-		A94AAC4F3B271F74411838B4 /* ar */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ar; path = ar.lproj/Localizable.strings; sourceTree = "<group>"; };
-		B2A53CFFDC7D638AC5DE7701 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		B4114500B83B02FA82625836 /* RLASN1DER.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RLASN1DER.h; sourceTree = "<group>"; };
-		B771848320DFDA465D98EA50 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		A1B2C3D4E5F60718293A4B5D /* vi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = vi; path = vi.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		B7C53FABB5BDB3F7426A8418 /* RLMFiSigner.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RLMFiSigner.h; sourceTree = "<group>"; };
 		C0797E5394713A1E2DCCFAE9 /* RLVirtualAccessoryTransport.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RLVirtualAccessoryTransport.m; sourceTree = "<group>"; };
-		C815847ACAD49A075E0320AD /* ko */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ko; path = ko.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		C8447C6DD6412C97B8543D6A /* RLStreamSocket.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RLStreamSocket.m; sourceTree = "<group>"; };
 		CA7364061F2BFE0187BCB6E3 /* MapKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MapKit.framework; path = System/Library/Frameworks/MapKit.framework; sourceTree = SDKROOT; };
 		CBD55A1225D5D830762C37DC /* RLIntegrityGuard.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RLIntegrityGuard.m; sourceTree = "<group>"; };
@@ -106,14 +97,11 @@
 		D128D3AE33299E3171EADC5A /* FavoriteEditorSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoriteEditorSheet.swift; sourceTree = "<group>"; };
 		D1A2487D97776230C7C8C226 /* RLIAP2Wire.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RLIAP2Wire.h; sourceTree = "<group>"; };
 		D658A6965830AE9C58583749 /* IAP2Link.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IAP2Link.swift; sourceTree = "<group>"; };
-		D6958B83ECEB98E5A16EF838 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
 		D7A8DAF2C6FADCE16A76D684 /* WebMercatorMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebMercatorMapView.swift; sourceTree = "<group>"; };
-		DF7D26E95522A61479EFE3BD /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
 		E03D775B14C975A60AD2AEA9 /* AVKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVKit.framework; path = System/Library/Frameworks/AVKit.framework; sourceTree = SDKROOT; };
 		E544A76904E586C96A16CCBE /* iReloc-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "iReloc-Bridging-Header.h"; sourceTree = "<group>"; };
 		E7F30031AF7BF549A91D5A06 /* LocationRefreshPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationRefreshPresenter.swift; sourceTree = "<group>"; };
 		EBB5484E788F05179423C283 /* FullScreenSearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FullScreenSearchView.swift; sourceTree = "<group>"; };
-		EC3EF8062447A8CB743981F8 /* ar */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ar; path = ar.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		EF4DBBA9F309A1BE0EA01E56 /* RLIAP2Wire.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RLIAP2Wire.m; sourceTree = "<group>"; };
 		FA6DE93B003D05C04B721A51 /* iRelocTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iRelocTheme.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -294,13 +282,7 @@
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				Base,
-				ar,
-				en,
-				ja,
-				ko,
 				vi,
-				"zh-Hans",
-				"zh-Hant",
 			);
 			mainGroup = 730EC98821A0CED0C0BA6CD0;
 			minimizedProjectReferenceProxies = 1;
@@ -419,13 +401,7 @@
 		0958B1E0183CF359ECFC3587 /* Localizable.strings */ = {
 			isa = PBXVariantGroup;
 			children = (
-				A94AAC4F3B271F74411838B4 /* ar */,
-				8A4243E5A9E89C75119A2CC4 /* en */,
 				A1B2C3D4E5F60718293A4B5C /* vi */,
-				940D967E61327CEA01707EA6 /* ja */,
-				42571E82F0E3EFF90636C838 /* ko */,
-				D6958B83ECEB98E5A16EF838 /* zh-Hans */,
-				210A4987E0EE5541974C526D /* zh-Hant */,
 			);
 			name = Localizable.strings;
 			sourceTree = "<group>";
@@ -433,13 +409,7 @@
 		BA3E366E29C909B48CF11242 /* InfoPlist.strings */ = {
 			isa = PBXVariantGroup;
 			children = (
-				EC3EF8062447A8CB743981F8 /* ar */,
-				B771848320DFDA465D98EA50 /* en */,
 				A1B2C3D4E5F60718293A4B5D /* vi */,
-				B2A53CFFDC7D638AC5DE7701 /* ja */,
-				C815847ACAD49A075E0320AD /* ko */,
-				DF7D26E95522A61479EFE3BD /* zh-Hans */,
-				5DD922CF32656EACF11711AB /* zh-Hant */,
 			);
 			name = InfoPlist.strings;
 			sourceTree = "<group>";

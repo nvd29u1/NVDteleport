@@ -2,12 +2,6 @@ import Foundation
 
 public enum AppLanguage: String, CaseIterable, Codable, Identifiable, Sendable {
     case system
-    case en
-    case zhHans = "zh-Hans"
-    case zhHant = "zh-Hant"
-    case ja
-    case ko
-    case ar
     case vi
 
     public var id: String { rawValue }
@@ -15,72 +9,20 @@ public enum AppLanguage: String, CaseIterable, Codable, Identifiable, Sendable {
     public var title: String {
         switch self {
         case .system: return L10n.tr("settings.language.system")
-        case .en: return "English"
-        case .zhHans: return "简体中文"
-        case .zhHant: return "繁體中文"
-        case .ja: return "日本語"
-        case .ko: return "한국어"
-        case .ar: return "العربية"
         case .vi: return "Tiếng Việt"
         }
     }
 
     public var locale: Locale {
-        switch self {
-        case .system: return .autoupdatingCurrent
-        case .en: return Locale(identifier: "en")
-        case .zhHans: return Locale(identifier: "zh-Hans")
-        case .zhHant: return Locale(identifier: "zh-Hant")
-        case .ja: return Locale(identifier: "ja")
-        case .ko: return Locale(identifier: "ko")
-        case .ar: return Locale(identifier: "ar")
-        case .vi: return Locale(identifier: "vi")
-        }
+        Locale(identifier: "vi")
     }
 
     public var resolvedCode: String {
-        switch self {
-        case .en:
-            return "en"
-        case .zhHans:
-            return "zh-Hans"
-        case .zhHant:
-            return "zh-Hant"
-        case .ja:
-            return "ja"
-        case .ko:
-            return "ko"
-        case .ar:
-            return "ar"
-        case .vi:
-            return "vi"
-        case .system:
-            let preferred = Bundle.main.preferredLocalizations.first ?? Locale.preferredLanguages.first ?? "en"
-            let lower = preferred.lowercased()
-            if lower.hasPrefix("zh") {
-                if lower.contains("hant") || lower.contains("tw") || lower.contains("hk") || lower.contains("mo") {
-                    return "zh-Hant"
-                }
-                return "zh-Hans"
-            }
-            if lower.hasPrefix("ja") {
-                return "ja"
-            }
-            if lower.hasPrefix("ko") {
-                return "ko"
-            }
-            if lower.hasPrefix("ar") {
-                return "ar"
-            }
-            if lower.hasPrefix("vi") {
-                return "vi"
-            }
-            return "en"
-        }
+        "vi"
     }
 
     public var isRTL: Bool {
-        Locale.Language(identifier: resolvedCode).characterDirection == .rightToLeft
+        false
     }
 }
 
@@ -160,31 +102,15 @@ public enum L10n {
     }
 
     public static var isChinese: Bool {
-        resolvedLanguageCode.lowercased().hasPrefix("zh")
+        false
     }
 
     public static var nominatimAcceptLanguage: String {
-        switch resolvedLanguageCode {
-        case "zh-Hans": return "zh-CN,en"
-        case "zh-Hant": return "zh-TW,zh-HK,en"
-        case "ja": return "ja,en"
-        case "ko": return "ko,en"
-        case "ar": return "ar,en"
-        case "vi": return "vi,en"
-        default: return "en,zh-CN"
-        }
+        "vi,en"
     }
 
     public static var bigDataCloudLanguage: String {
-        switch resolvedLanguageCode {
-        case "zh-Hans": return "zh"
-        case "zh-Hant": return "zh-Hant"
-        case "ja": return "ja"
-        case "ko": return "ko"
-        case "ar": return "ar"
-        case "vi": return "vi"
-        default: return "en"
-        }
+        "vi"
     }
 
     public static var activeBundle: Bundle {

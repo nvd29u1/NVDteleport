@@ -1,2 +1,0 @@
-"NSLocationWhenInUseUsageDescription" = "يُستخدم أثناء حقن الموقع للحفاظ على تشغيل iReloc في الخلفية وتفعيل اشتراك خدمات الموقع من النظام.";
-"NSLocationAlwaysAndWhenInUseUsageDescription" = "يُستخدم أثناء حقن الموقع للحفاظ على نشاط iReloc في الخلفية ومنع تعليق النظام من إسقاط الموقع المحاكى.";
