@@ -19,3 +19,4 @@
 - Mở NVDteleport, chọn một điểm trên bản đồ rồi bấm bắt đầu định vị.
 - Làm theo hướng dẫn trong ứng dụng để tắt rồi bật lại Dịch vụ định vị, chờ trạng thái GPS phụ kiện hoạt động.
 - Khi dùng xong, bấm dừng và khôi phục để trở về vị trí thật.
+- Đổi vị trí chạy qua Wi-Fi hoặc 4G, không cần bật Wi-Fi.
