@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="logo.png" alt="Logo NVDfakemap" width="120">
+  <img src="logo.png" alt="Logo NVDteleport" width="120">
 </p>
 
-# NVDfakemap
+# NVDteleport
 
-[![Platform](https://img.shields.io/badge/Platform-iOS%2016-blue?style=flat-square)](https://github.com/nvd29u1/NVDfakemap)
+[![Platform](https://img.shields.io/badge/Platform-iOS%2016-blue?style=flat-square)](https://github.com/nvd29u1/NVDteleport)
 [![License](https://img.shields.io/badge/License-AGPL--3.0-green?style=flat-square)](LICENSE)
 [![Swift](https://img.shields.io/badge/Swift-5.0-orange?style=flat-square)](https://swift.org)
 
@@ -14,8 +14,8 @@
 
 ## Cài đặt
 
-- Tải `NVDfakemap-v1.ipa` ở mục [Releases](https://github.com/nvd29u1/NVDfakemap/releases).
+- Tải `NVDteleport-v1.ipa` ở mục [Releases](https://github.com/nvd29u1/NVDteleport/releases).
 - Ký và cài IPA bằng Apple ID cá nhân qua NVD Sideload hoặc công cụ sideload tương tự.
-- Mở NVDfakemap, chọn một điểm trên bản đồ rồi bấm bắt đầu định vị.
+- Mở NVDteleport, chọn một điểm trên bản đồ rồi bấm bắt đầu định vị.
 - Làm theo hướng dẫn trong ứng dụng để tắt rồi bật lại Dịch vụ định vị, chờ trạng thái GPS phụ kiện hoạt động.
 - Khi dùng xong, bấm dừng và khôi phục để trở về vị trí thật.
